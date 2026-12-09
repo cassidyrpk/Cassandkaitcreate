@@ -1,0 +1,9 @@
+{
+  "name": "cassandkaitcreate-site",
+  "private": true,
+  "type": "module",
+  "description": "Cass&Kait Create website with a private stats backend on Netlify Functions + Blobs",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12"
+  }
+}

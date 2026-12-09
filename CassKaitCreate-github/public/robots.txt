@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /account.html
+Disallow: /cart.html
+Disallow: /thank-you.html
+Disallow: /admin.html
+
+Sitemap: https://cassandkaitcreate.com/sitemap.xml

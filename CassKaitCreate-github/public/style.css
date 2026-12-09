@@ -1,0 +1,39 @@
+/* Cass&KaitCreate — shared styles */
+html { scroll-behavior: smooth; accent-color: #7D6755; }
+body { margin: 0; -webkit-font-smoothing: antialiased; }
+a { color: #3B2F27; text-decoration: none; }
+a:hover { color: #7D6755; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+
+input, select, textarea {
+  box-sizing: border-box; width: 100%; border: 1px solid #D9C9B4; background: #FFFFFF;
+  padding: 14px 16px; font-family: Jost, sans-serif; font-size: 15px; color: #3B2F27; border-radius: 0;
+}
+input:focus, select:focus, textarea:focus, button:focus-visible, a:focus-visible { outline: 2px solid #7D6755; outline-offset: 2px; }
+label { font-size: 13px; letter-spacing: 0.06em; color: #5E4E42; }
+
+/* Header */
+.ck-logo { height: 32px; width: auto; max-width: 100%; display: block; }
+@media (max-width: 700px) {
+  .ck-logo { height: 20px; }
+  .ck-menu-label { display: none; }
+  .ck-tabs { display: none !important; }
+  .ck-row { padding: 10px 20px !important; }
+  .ck-promo { font-size: 11px !important; padding: 6px 20px !important; }
+}
+
+/* Phone sizing for big headings and roomy sections */
+@media (max-width: 700px) {
+  main h1 { font-size: 40px !important; }
+  main h2 { font-size: 30px !important; }
+  main section, main { padding-left: 20px !important; padding-right: 20px !important; }
+  main section > div[style*="min-height: 600px"] { min-height: 480px !important; padding: 40px 16px !important; }
+  main section > div[style*="min-height: 600px"] > div { padding: 32px 20px !important; }
+}
+
+/* FAQ */
+summary::-webkit-details-marker { display: none; }
+details[open] .faq-plus { transform: rotate(45deg); }
+.faq-plus { transition: transform .2s; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
