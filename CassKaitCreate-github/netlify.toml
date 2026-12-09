@@ -1,7 +1,0 @@
-# Cass&Kait Create website on Netlify
-[build]
-  publish = "public"
-  functions = "netlify/functions"
-
-[functions]
-  node_bundler = "esbuild"
